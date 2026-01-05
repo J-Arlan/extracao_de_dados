@@ -102,4 +102,4 @@ os.makedirs(caminho_salvar, exist_ok=True)
 nome_arquivo = f"marca_visa_{data_atual}.xlsx"
 caminho_completo = os.path.join(caminho_salvar, nome_arquivo)
 df.to_excel(caminho_completo, index=False)
-Print = "Realizado com sucesso!"
+

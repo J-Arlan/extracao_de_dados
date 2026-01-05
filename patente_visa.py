@@ -10,7 +10,6 @@ import pandas as pd # importante para manipulação de dados, e extração
 from datetime import datetime
 import time
 
-testando
 # Caminho do ChromeDriver
 caminho_chromedriver = r"C:\Users\pse.100280\Projetos\Extrair dados\chromedriver-win64\chromedriver.exe"
 
